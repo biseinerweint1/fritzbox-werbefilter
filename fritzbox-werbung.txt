@@ -1,9 +1,9 @@
 # Titel: Nur-Werbung-Filterliste fuer FRITZ!Box (FRITZ!OS 8.50+ DNS-Filter)
-# Quelle: Werbeserver-Abschnitte von EasyList + EasyList Germany (https://easylist.to), Lizenz GPLv3 / CC BY-SA 3.0
+# Quelle: Werbeserver-Abschnitte von EasyList + EasyList Germany (https://easylist.to), Lizenz GPLv3 / CC BY-SA 3.0, plus ergaenzungen.txt
 # Inhalt: nur Werbung. Kein Tracking, keine Malware, kein Social-Media-Blocking.
 # Format: eine Domain pro Zeile, Subdomains werden mitgesperrt
-# Stand: 2026-12-07 14:48 UTC
-# Eintraege: 49509
+# Stand: 2026-12-07 14:57 UTC
+# Eintraege: 49517
 000491b06a.com
 0017c6c37c.com
 0019x.com
@@ -561,6 +561,7 @@
 2m3gdt0gc.de
 2m55gqleg.de
 2mdn-cn.net
+2mdn.net
 2mf9kkbhab31.com
 2mg2ibr6b.de
 2mke5l187.de
@@ -2431,6 +2432,8 @@ adserve.com
 adserve.ph
 adserverplus.com
 adserverpub.com
+adservice.google.com
+adservice.google.de
 adservicemedia.dk
 adserving.unibet.com
 adservingfactory.com
@@ -5810,7 +5813,6 @@ bidberry.net
 bidbrain.app
 bidclickmedia.com
 bidcliq.com
-bidder.criteo.com
 bidder.newspassid.com
 bidderads.com
 biddersaromal.com
@@ -9636,6 +9638,8 @@ crisp-freedom.com
 crispads.com
 cristochris.com
 critchbludger.com
+criteo.com
+criteo.net
 criticalaeroplanepleat.com
 crittereasilyhangover.com
 crizzelpirl.com
@@ -14794,6 +14798,7 @@ epthmgzgztzxt.online
 eptwm.com
 epujzqxuglzzo.site
 eputysolomon.com
+epvavefjltzhip.com
 epwpsssmnituo.space
 epxniaadddb.com
 epyeepoyznjmv.site
@@ -18330,6 +18335,7 @@ googleads.github.io
 googleadservices-cn.com
 googleadsserving.cn
 googleapi.club
+googlesyndication.com
 googletagservices.com
 googlevads-cn.com
 googlylaconic.rest
@@ -27599,6 +27605,7 @@ mokiehodjzotc.space
 moknbgksokmnn.site
 moksoxos.com
 molalaunswear.com
+moldedlimbas.com
 molebjeivsqwq.online
 moleconcern.com
 molecularrather.com
@@ -30298,6 +30305,7 @@ oidiaacrodus.click
 oidianeedled.com
 oidkldxchgtii.site
 oidnrkswylswk.site
+oidwlfedang.com
 oidzrvnbsbgmx.online
 oiegizaaduuzt.space
 oifeqfiurelhe.site
@@ -31463,7 +31471,6 @@ paetitrsmslrq.website
 paeuyoidoanlo.site
 pafmvycsjgbxc.space
 page-kit.io
-pagead2.googlesyndication.com
 pageantfrolicborgh.cfd
 pagecrate.io
 pagejunky.com
@@ -35333,6 +35340,7 @@ realbig.media
 realcfadsblog.com
 realclick.co.kr
 realhumandeals.com
+realismgalbula.com
 realizationnewestfangs.com
 realizebutterflyfarfetched.com
 realizerequiredsocially.com
@@ -35792,7 +35800,6 @@ resumetwigincarnate.com
 resurgehyblan.com
 reswimcaunch.com
 retagro.com
-retailmedia-static.criteo.com
 retainedmonday.com
 retaingravely.com
 retaliateseized.com
@@ -43670,6 +43677,7 @@ uyllnqdqporsq.space
 uyndrsehspfpv.site
 uynukzlkdixye.site
 uynviwrmfh.com
+uyowuuskyjfxb.space
 uyprwkmrammol.space
 uyqhhxjylygof.site
 uyriroadwtdwu.space

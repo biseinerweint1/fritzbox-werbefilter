@@ -1,0 +1,8 @@
+# Zusaetzliche reine Werbe-Domains, die EasyList nur per Pfad oder Element-Ausblendung sperrt
+# und die daher in den Domain-Regeln fehlen. Eine Domain pro Zeile.
+googlesyndication.com
+2mdn.net
+adservice.google.com
+adservice.google.de
+criteo.com
+criteo.net
